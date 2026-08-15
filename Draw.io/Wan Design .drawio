@@ -1,0 +1,49 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="N7bEjlYJ7QLmu8FLmJK7">
+    <mxGraphModel dx="1222" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;graph TD\n    Core1[LON-CORE-01]\n    ManRtr[\&quot;MAN-RTR-01&lt;br/&gt;Manchester\&quot;]\n    \n    Core2[LON-CORE-02]\n    BhmRtr[\&quot;BHM-RTR-01&lt;br/&gt;Birmingham\&quot;]\n\n    Core1 ---|GRE over IPsec| ManRtr\n    Core2 ---|GRE over IPsec| BhmRtr&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="AtVcL0cX8yiNNKaqzZeH-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="LON-CORE-01" mermaidId="n:Core1" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="LON-CORE-01" id="AtVcL0cX8yiNNKaqzZeH-2">
+          <mxCell parent="AtVcL0cX8yiNNKaqzZeH-1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
+            <mxGeometry height="54" width="156" x="30" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="MAN-RTR-01&#xa;Manchester" mermaidId="n:ManRtr" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="MAN-RTR-01&#xa;Manchester" id="AtVcL0cX8yiNNKaqzZeH-3">
+          <mxCell parent="AtVcL0cX8yiNNKaqzZeH-1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
+            <mxGeometry height="73" width="147" x="35" y="153" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="LON-CORE-02" mermaidId="n:Core2" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="LON-CORE-02" id="AtVcL0cX8yiNNKaqzZeH-4">
+          <mxCell parent="AtVcL0cX8yiNNKaqzZeH-1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
+            <mxGeometry height="54" width="156" x="236" y="30" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="BHM-RTR-01&#xa;Birmingham" mermaidId="n:BhmRtr" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="BHM-RTR-01&#xa;Birmingham" id="AtVcL0cX8yiNNKaqzZeH-5">
+          <mxCell parent="AtVcL0cX8yiNNKaqzZeH-1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
+            <mxGeometry height="73" width="147" x="241" y="153" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="GRE over IPsec" mermaidId="e:Core1-&gt;ManRtr#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=none;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="GRE over IPsec" id="AtVcL0cX8yiNNKaqzZeH-6">
+          <mxCell edge="1" parent="AtVcL0cX8yiNNKaqzZeH-1" source="AtVcL0cX8yiNNKaqzZeH-2" style="curved=1;startArrow=none;endArrow=none;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="AtVcL0cX8yiNNKaqzZeH-3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="GRE over IPsec" mermaidId="e:Core2-&gt;BhmRtr#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=none;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="GRE over IPsec" id="AtVcL0cX8yiNNKaqzZeH-7">
+          <mxCell edge="1" parent="AtVcL0cX8yiNNKaqzZeH-1" source="AtVcL0cX8yiNNKaqzZeH-4" style="curved=1;startArrow=none;endArrow=none;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="AtVcL0cX8yiNNKaqzZeH-5">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
